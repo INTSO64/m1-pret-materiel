@@ -63,24 +63,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 ### Échange n° 1
 
 - **Partie / niveau** : partie 1, niveau 1
-- **Essai seul avant le prompt** (durée, résultat) : 3min. J'ai chercher le résultat en tappant "html:5" dans l'éditeur de code et cela a mis "<html lang="en">".
-- **Prompt envoyé** : Quelles sont les possibilités de remplissage dans la balise "<html lang="___">" dans html. Quelles sont ses significations?
-- **Réponse retenue** (résumé) : l'option "lang=___" permet de définir la langue de son contenu. Elle peut être différente pour chaque balise dans une page.
+- **Essai seul avant le prompt** (durée, résultat) : 10min. J'ai chercher le résultat en tappant "html:5" dans l'éditeur de code et cela a mis "lang="en"" et "charset="UTF-8"".
+- **Prompt envoyé** : Quelles sont les possibilités de remplissage attributs "lang="___""" et "charset="___"" dans html. Quelles sont ses significations?
+- **Réponse retenue** (résumé) : l'attribut "lang=___" permet de définir la langue du contenu de la balise, elle peut être différente pour chaque balise dans une page.
+L'attribut "charset" permet de définir l'encodage qu'on utilise dans la page. L'encodage permet d'afficher correctement les caractères et les symboles pour que cela ne soit pas interpreté autrement par le navigateur.
 - **Réponse rejetée ou modifiée**, avec la raison :
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) : 
 - **Apprentissage** (une phrase, avec vos mots) : on peut préciser la langue du contenu de chaque balise dans une page, elle peut être différente pour chaque balise.
+L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage universel pour les documents HTML.
 
 ### Échange n° 2
-
-- **Partie / niveau** : partie 1, niveau 1
-- **Essai seul avant le prompt** : 7min. J'ai chercher le résultat en tappant "html:5" dans l'éditeur de code et cela a mis "<meta charset="UTF-8">".
-- **Prompt envoyé** : Quelles sont les possibilités de remplissage dans la balise "<meta charset="___">" dans html. Quelles sont ses significations?
-- **Réponse retenue** : l'attribut "charset" permet de définir l'encodage qu'on utilise dans la page. L'encodage permet d'afficher correctement les caractères et les symboles pour que cela ne soit pas interpreté autrement par le navigateur.
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** : l'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage universel pour les documents HTML.
-
-### Échange n° 3
 
 - **Partie / niveau** :
 - **Essai seul avant le prompt** :
