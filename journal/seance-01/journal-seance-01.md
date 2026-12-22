@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☒ | ☐ | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☒ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☒ | ☐ |
+| Grille Bootstrap | ☐ | ☒ | ☐ | ☐ |
+| Tests responsive | ☐ | ☒ | ☐ | ☐ |
 
 ---
 
@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+| 19:15 | 1 | Les 14 trous dans la page `liste.html ` complétés | Je ne connais pas les détails des balises sans attributs | Documentation sur les balises, les possibilitées d'attributs et ses significations |
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,8 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : `meta viewport` indique au navigateur mobile d'utiliser la largeur réelle de l'écran. Sans cette balise, le téléphone affiche la page comme sur un ordinateur, puis la réduit : tout devient minuscule.
+> Il faut séparer `thead` et `tbody` pour mieux structurer les données. Cela facilite aussi la séléction des parties du tableau dans CSS. On peut ajouter plusieurs `tbody` dans un même table pour bien regrouper les informations dans le tableau si nécessaire.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
@@ -61,15 +62,25 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
+- **Partie / niveau** : partie 1, niveau 1
+- **Essai seul avant le prompt** (durée, résultat) : 3min. J'ai chercher le résultat en tappant "html:5" dans l'éditeur de code et cela a mis "<html lang="en">".
+- **Prompt envoyé** : Quelles sont les possibilités de remplissage dans la balise "<html lang="___">" dans html. Quelles sont ses significations?
+- **Réponse retenue** (résumé) : l'option "lang=___" permet de définir la langue de son contenu. Elle peut être différente pour chaque balise dans une page.
 - **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : 
+- **Apprentissage** (une phrase, avec vos mots) : on peut préciser la langue du contenu de chaque balise dans une page, elle peut être différente pour chaque balise.
 
 ### Échange n° 2
+
+- **Partie / niveau** : partie 1, niveau 1
+- **Essai seul avant le prompt** : 7min. J'ai chercher le résultat en tappant "html:5" dans l'éditeur de code et cela a mis "<meta charset="UTF-8">".
+- **Prompt envoyé** : Quelles sont les possibilités de remplissage dans la balise "<meta charset="___">" dans html. Quelles sont ses significations?
+- **Réponse retenue** : l'attribut "charset" permet de définir l'encodage qu'on utilise dans la page. L'encodage permet d'afficher correctement les caractères et les symboles pour que cela ne soit pas interpreté autrement par le navigateur.
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** :
+- **Apprentissage** : l'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage universel pour les documents HTML.
+
+### Échange n° 3
 
 - **Partie / niveau** :
 - **Essai seul avant le prompt** :
