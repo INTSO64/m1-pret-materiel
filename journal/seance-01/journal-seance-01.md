@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 | 19:15 | 1 | Les 14 trous dans la page `liste.html ` complétés | Je ne connais pas les détails des balises sans attributs | Documentation sur les balises, les possibilitées d'attributs et ses significations |
-| | 2 | | | |
+| 22:40 | 2 | Les trous et les équipements dans `formulaire.html` sont complétés. Les tests sont faits | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -48,7 +48,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : La différence entre `id` et `name` est que `id` sert à identifier un élément unique dans une page HTML dans css par exemple alors que `name` est un nom qui sert à passer et récupérer un donnée d'un champ via un formulaire. C'est `name` qui servira à PHP.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
