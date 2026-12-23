@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 | 19:15 | 1 | Les 14 trous dans la page `liste.html ` complétés | Je ne connais pas les détails des balises sans attributs | Documentation sur les balises, les possibilitées d'attributs et ses significations |
 | 22:40 | 2 | Les trous et les équipements dans `formulaire.html` sont complétés. Les tests sont faits | | |
-| | 3 | | | |
+| 23:41 | 3 | Les CSS suivant le cahier des charges ont été appliqués en utilisant Bootstrap uniquement, pas de css personnalisé | Je ne connais pas bien les significations des classes de grilles dans Bootstrap. | Lire la documentation de Bootstrap et demander l'IA si il je ne comprends pas. |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -74,13 +74,13 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 
 ### Échange n° 2
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
+- **Partie / niveau** : partie 3, niveau 2
+- **Essai seul avant le prompt** : utilisation des balises de Bootstrap
+- **Prompt envoyé** : Quelles sont les possibilités (niveau code) pour qu'une balise Bootstrap ne renvoi pas le style voulu?
+- **Réponse retenue** : Le style de Bootstrap peut n'apparaît pas parce que la classe n'existe pas dans la version 5 mais dans la version 6.
+- **Réponse rejetée ou modifiée** : un conflit avec une autre bibliothèque était proposé, mais ici on utilise que Bootstrap.
+- **Vérification effectuée** : quelle est la version de Bootstrap chargée dans le code et quelle version j'utilise pour la documentation.
+- **Apprentissage** : On doit utiliser les syntaxes et classes dans la version chargée dans la balise "meta" et dans Javascript.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
