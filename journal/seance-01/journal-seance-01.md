@@ -82,6 +82,16 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 - **Vérification effectuée** : quelle est la version de Bootstrap chargée dans le code et quelle version j'utilise pour la documentation.
 - **Apprentissage** : On doit utiliser les syntaxes et classes dans la version chargée dans la balise "meta" et dans Javascript. On lit les attributs à comme des propriétés css.
 
+### Échange n° 3
+
+- **Partie / niveau** : partie 4, niveau 2
+- **Essai seul avant le prompt** : Essai avec les balises dans la documentation.
+- **Prompt envoyé** : quelle est la façon recommandée pour contrôler les bordures d'un élément en bootstrap? Le mettre dans une table ou dans un <span class="border-...">? et comment contrôler la texture de la bordure?
+- **Réponse retenue** : 
+- **Réponse rejetée ou modifiée** : L'IA proposait de modifier les bordures selon les points d'arrêt, ce qui n'est pas nécessaire.
+- **Vérification effectuée** : 
+- **Apprentissage** : 
+
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
