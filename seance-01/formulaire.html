@@ -30,10 +30,9 @@
     </header>
 
     <main>
-      <div class="container">
+      <div class="container-fluid mt-4">
         <h2>Nouveau prêt</h2>
-      </div>
-      <div class="container-fluid text-center">
+      
         <form action="#" method="post">
           <div class="row mb-3">
             <label for="emprunteur" class="form-label">Nom de l'emprunteur</label>
@@ -45,20 +44,20 @@
           </div>
 
           <div class="row mb-3">
-            <label for="equipement" class="form-label">Équipement</label>
-            <select id="equipement" name="equipement">
-                <option value="VP-001">Vidéoprojecteur</option>
-                <option value="VP-002">Écran de projection</option>
-                <!-- compléter avec vos équipements -->
-            </select>
+              <label for="equipement" class="form-label">Équipement</label>
+              <select id="equipement" name="equipement">
+                  <option value="VP-001">Vidéoprojecteur</option>
+                  <option value="VP-002">Écran de projection</option>
+                  <!-- compléter avec vos équipements -->
+              </select>
           </div>
 
           <div class="row mb-3">
-            <div class="col-md-6">
+            <div class="col-6 col-md-6 col-lg-6">
               <label for="date_sortie" class="form-label">Date de sortie</label>
               <input type="date" id="date_sortie" name="date_sortie" required>
             </div>
-            <div class="col-md-6">
+            <div class="col-6 col-md-6 col-lg-6">
               <label for="date_retour" class="form-label">Retour prévu</label>
               <input type="date" id="date_retour" name="date_retour" required>
             </div>
@@ -68,7 +67,7 @@
             <label for="remarques" class="form-label">Remarques</label>
             <textarea id="remarques" name="remarques" rows="3"></textarea>
           </div>
-          <div class ="row mb-3">  
+          <div class ="row mb-3">
             <button type="submit" class="btn btn-primary">Enregistrer le prêt</button>
           </div>
         </form>
