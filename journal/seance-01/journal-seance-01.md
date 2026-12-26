@@ -35,7 +35,7 @@ Une ligne par étape, remplie pendant le travail.
 | 19:15 | 1 | Les 14 trous dans la page `liste.html ` complétés | Je ne connais pas les détails des balises sans attributs | Documentation sur les balises, les possibilitées d'attributs et ses significations |
 | 22:40 | 2 | Les trous et les équipements dans `formulaire.html` sont complétés. Les tests sont faits | | |
 | 23:41 | 3 | Les CSS suivant le cahier des charges ont été appliqués en utilisant Bootstrap uniquement, pas de css personnalisé | Je ne connais pas bien les significations des classes de grilles dans Bootstrap. | Lire la documentation de Bootstrap et demander l'IA si il je ne comprends pas. |
-| | 4 | | | |
+| 14:24 | 4 | Correction du responsive des champ dans `formulaire.html`. Le capture des écrans pour 360px, 768px, 1280px | J'ai essayé de faire le positionnement des élements dans les pages en utilisant juste les grilles et cela ne renvoyait pas le css voulu. | J'ai recherché les balises à utiliser dans la documentation de Bootstrap, j'ai aussi demandé a l'IA d'expliquer la balise adaptée. |
 | | 5 | | | |
 | | 6 | | | |
 
@@ -52,7 +52,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : La navigation se replie à partir de 768 px. La classe qui commande ce seuil est `.navbar-expand-sm`
 
 ---
 
