@@ -76,11 +76,11 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 
 - **Partie / niveau** : partie 3, niveau 2
 - **Essai seul avant le prompt** : utilisation des balises de Bootstrap
-- **Prompt envoyé** : Quelles sont les possibilités (niveau code) pour qu'une balise Bootstrap ne renvoi pas le style voulu?
-- **Réponse retenue** : Le style de Bootstrap peut n'apparaît pas parce que la classe n'existe pas dans la version 5 mais dans la version 6.
+- **Prompt envoyé** : Quelles sont les possibilités (niveau code) pour qu'une balise Bootstrap ne renvoi pas le style voulu? Explique la balise "ul class="navbar-nav me-auto mb-2 mb-lg-0"".
+- **Réponse retenue** : Le style de Bootstrap peut n'apparaît pas parce que la classe n'existe pas dans la version 5 mais dans la version 6. Les attributs "me-auto mb-2 mb-lg-0" servent à organiser la disposition une liste de liens de navigation dans une barre de menu: mb: margin-bottom, on peut definir la marge selon un point d'arret specifique (ex: mb-lg-0 c'est à dire: on met margin-bottom à 0 au point d'arrêt lg).
 - **Réponse rejetée ou modifiée** : un conflit avec une autre bibliothèque était proposé, mais ici on utilise que Bootstrap.
 - **Vérification effectuée** : quelle est la version de Bootstrap chargée dans le code et quelle version j'utilise pour la documentation.
-- **Apprentissage** : On doit utiliser les syntaxes et classes dans la version chargée dans la balise "meta" et dans Javascript.
+- **Apprentissage** : On doit utiliser les syntaxes et classes dans la version chargée dans la balise "meta" et dans Javascript. On lit les attributs à comme des propriétés css.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
