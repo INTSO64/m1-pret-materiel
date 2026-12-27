@@ -36,7 +36,7 @@ Une ligne par étape, remplie pendant le travail.
 | 22:40 | 2 | Les trous et les équipements dans `formulaire.html` sont complétés. Les tests sont faits | | |
 | 23:41 | 3 | Les CSS suivant le cahier des charges ont été appliqués en utilisant Bootstrap uniquement, pas de css personnalisé | Je ne connais pas bien les significations des classes de grilles dans Bootstrap. | Lire la documentation de Bootstrap et demander l'IA si il je ne comprends pas. |
 | 14:24 | 4 | Correction du responsive des champ dans `formulaire.html`. Le capture des écrans pour 360px, 768px, 1280px | J'ai essayé de faire le positionnement des élements dans les pages en utilisant juste les grilles et cela ne renvoyait pas le css voulu. | J'ai recherché les balises à utiliser dans la documentation de Bootstrap, j'ai aussi demandé a l'IA d'expliquer la balise adaptée. |
-| | 5 | | | |
+| 20:38 | 5 | La page `detail.html` a été constuit à partir de la maquette donnée | Difficulté dans l'ajustement des espacement comme dans la maquette. | Demandé à l'IA d'expliquer pourquoi est ce qu'il y a un espace vide dans le div de la ligne que je manipule |
 | | 6 | | | |
 
 ### Questions posées par le TP
@@ -86,11 +86,21 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 
 - **Partie / niveau** : partie 4, niveau 2
 - **Essai seul avant le prompt** : Essai avec les balises dans la documentation.
-- **Prompt envoyé** : quelle est la façon recommandée pour contrôler les bordures d'un élément en bootstrap? Le mettre dans une table ou dans un <span class="border-...">? et comment contrôler la texture de la bordure?
+- **Prompt envoyé** : quelle est la façon recommandée pour contrôler les bordures d'un élément en bootstrap? Le mettre dans une table ou dans un <span class="border-...">? et comment contrôler la texture de la bordure? Comment bien structurer la page si on utilise plusieurs row et col qui se suivent.
 - **Réponse retenue** : 
 - **Réponse rejetée ou modifiée** : L'IA proposait de modifier les bordures selon les points d'arrêt, ce qui n'est pas nécessaire.
-- **Vérification effectuée** : 
-- **Apprentissage** : 
+- **Vérification effectuée** : Suppression de la classe "row" au dessus de "row" pour éviter les gouttières que cela met par défaut.
+- **Apprentissage** : Bootstrap recommande déja la structure (container->row->col->row) et le respecter.
+
+### Échange n° 4
+
+- **Partie / niveau** : partie 5, niveau 2
+- **Essai seul avant le prompt** : Essai avec les balises dans la documentation.
+- **Prompt envoyé** : Dans la première ligne "<div class="row mb-3">", pourquoi est ce que son contenu ne prend pas toute la largeur du div mais laisse un petit espace alors que je définit déjà la largeur des colonnes?
+- **Réponse retenue** : la class row met une gouttière par défaut pour l'espacement de sont contenu, la somme des points d'arrêt des colonnes dans la classe row ne fait pas 12 et certaines colonnes ne peut pas supporter leurs contenus.
+- **Réponse rejetée ou modifiée** : 
+- **Vérification effectuée** : j'ai essayer pour toutes les possibilités de la classe "row".
+- **Apprentissage** : On est pas obligé de définir la largeur des colonnes mais on peut juste mettre la classe "col" ou "col-auto" sans chiffre pour laisser Bootstrap la boîte selon son contenu.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
@@ -100,8 +110,8 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 
 | Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
 |---|---|---|---|
-| | | | |
-
+| Le contenu du div garde une espace vide mais ne prenait pas toute la largeur du div alors que j'organie déja la ligne avec "row" et "col"| L'attribut "row" met une gouttière dans le div | J'ai mis g-0 (gap: 0) pour supprimer la gouttière par défaut pour que le contenu prenne toute la largeur. | Ne pas mettre un "row" directement dans un "row" mais respecter la structure (container->row->col->row),  |
+| L'espacement des div ne correspond pas à celui dans la maquette, certains div s'entassent | La somme des colonnes ne fait pas 12  | On a mis "col" ou "col-auto" pour répartir automatiquement la largeur | ne pas toujours predéfinir la largeur des colonnes mais adapter selon le contexte. |
 ---
 
 ## 5. Défi de niveau 3 (si réalisé)
