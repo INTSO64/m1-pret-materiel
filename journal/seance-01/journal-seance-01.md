@@ -8,7 +8,7 @@
 | **Durée réelle** | 1 h |
 | **Dépôt public** | https://github.com/INTSO64/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | 01b4667 |
+| **Dernier commit** | bab78b |
 
 ---
 
@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 23:41 | 3 | Les CSS suivant le cahier des charges ont été appliqués en utilisant Bootstrap uniquement, pas de css personnalisé | Je ne connais pas bien les significations des classes de grilles dans Bootstrap. | Lire la documentation de Bootstrap et demander l'IA si il je ne comprends pas. |
 | 14:24 | 4 | Correction du responsive des champ dans `formulaire.html`. Le capture des écrans pour 360px, 768px, 1280px | J'ai essayé de faire le positionnement des élements dans les pages en utilisant juste les grilles et cela ne renvoyait pas le css voulu. | J'ai recherché les balises à utiliser dans la documentation de Bootstrap, j'ai aussi demandé a l'IA d'expliquer la balise adaptée. |
 | 20:38 | 5 | La page `detail.html` a été constuit à partir de la maquette donnée | Difficulté dans l'ajustement des espacement comme dans la maquette. | Demandé à l'IA d'expliquer pourquoi est ce qu'il y a un espace vide dans le div de la ligne que je manipule |
-| | 6 | | | |
+| 23:22 | 6 | Activation du changement de thème claire/sombre dans toutes les pages. | | |
 
 ### Questions posées par le TP
 
@@ -102,6 +102,16 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 - **Vérification effectuée** : j'ai essayer pour toutes les possibilités de la classe "row".
 - **Apprentissage** : On est pas obligé de définir la largeur des colonnes mais on peut juste mettre la classe "col" ou "col-auto" sans chiffre pour laisser Bootstrap la boîte selon son contenu.
 
+### Échange n° 5
+
+- **Partie / niveau** : partie 6, niveau 3
+- **Essai seul avant le prompt** : 
+- **Prompt envoyé** : Comment activer le thème sombre avec bootstrap en utilisant "data-bs-theme="dark""?
+- **Réponse retenue** : Le changement de thème par l'attribut  `data-bs-theme="dark"` est disponible à partir de la version `5.3` de Bootstrap, et pour activer le thème sombre il faut ajouter l'attribut `data-bs-theme="dark"` sur la balise <html> et Bootstrap ajuste automatiquement les couleurs des composants de la page.
+- **Réponse rejetée ou modifiée** :     
+- **Vérification effectuée** : j'ai d'abord mis la classe `data-bs-theme="dark"` sur la balise html si le thème sombre fonctionne.
+- **Apprentissage** : Bootstrap ajuste automatiquement les couleurs claires/sombres par `data-bs-theme="dark"` à condition de ne pas mettre des classes fixes (claires ou sombres) sur les composants.
+
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
@@ -116,10 +126,10 @@ L'encodage "UTF-8" est recommandé pour les documents HTML car il est l'encodage
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
+- **Défi choisi** (A, B, C ou D) : A
+- **Démarche suivie** : j'ai d'abord mis la classe `data-bs-theme="dark"` sur la balise html si le thème sombre fonctionne, ensuite j'ai mis le boutton qui change le thème en claire ou sombre par Javascript. J'ai copier pour toutes les pages.
 - **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+- **Limites constatées** : Si on est on mode sombre, quand on change de page, le thème devient claire. 
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
