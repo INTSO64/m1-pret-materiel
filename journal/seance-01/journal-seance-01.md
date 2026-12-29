@@ -146,55 +146,55 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> <header></header>, <nav></nav>, <main></main>, <footer></footer>
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> On associe `label` et champ avec `for` et `id` pour associer le `label` au champ. Cela permet à l'utilisateur de cliquer sur le label pour focus sur le champ sans à appuyer sur le champ.
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> `col-md-6` fait prendre 100% de la largeur à 500px, et à 900px 50% de la largeur
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> `container` met par défaut la largeur maximale selon la taille de l'écran et `container-fluid` met toujours max-width: 100%
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> Pour une même propriété celui qui est chargé la dernière a la priorité sauf si l'un a un `!important`.
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> L'interêt d'un Framework CSS est de pouvoir coder vite et d'avoir une interface uniforme dans toute les pages sans avoir à faire tous les CSS à la main. Les Framework CSS facilitent aussi le `responsive design` des page pour l'utilisation dans différentes tailles d'écran. Son coût est l'apprentissage de la convention et des règles de base du Framework.
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
-- **Question à poser en début de séance 2** :
+- **Une notion maintenant claire** : utilisation des classes `sm`, `md`, `lg` et des attributs css comme `margin`, `padding`, `gap`
+- **Une notion encore floue** : 
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : 
+- **Part du travail assistée par l'IA** (estimation en %) : 50%
+- **Question à poser en début de séance 2** : Qu'est ce qu'on doit apprendre par cœur et qu'est ce qu'on doit lire dans la documentation?
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☒ | ☐ |
 | Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☒ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
-- [ ] Sources placées dans `seance-01/`, commits poussés
+- [X] Pages validées sans erreur
+- [X] Numéro ETU renseigné en tête de journal
+- [X] Journal placé dans `journal/seance-01/` du dépôt public
+- [X] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [X] Sources placées dans `seance-01/`, commits poussés
 - [ ] Tag `seance-01` créé et poussé
