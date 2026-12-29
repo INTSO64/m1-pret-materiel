@@ -146,7 +146,7 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> <header></header>, <nav></nav>, <main></main>, <footer></footer>
+> `<header></header>`, `<nav></nav>`, `<main></main>`, `<footer></footer>`
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
